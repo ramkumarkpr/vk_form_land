@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  position: fixed;
+  background-color: white;
+  width: 100%;
+}
+
+.nav-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.logo-vertical {
+  border-left: 3px solid rgb(255, 196, 0);
+  height: 50px;
+  display: inline-block;
+}
+
+.vk-slogan h4 {
+  color: green;
+  font-weight: bolder;
+  font-size: x-large;
+}
+
+.vk-slogan p {
+  font-weight: bold;
+  color: rgb(90, 89, 89);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.nav-links li {
+  font-weight: bolder;
+  color: rgb(90, 89, 89);
+  font-size: 18px;
+}
+
+.nav-links li:nth-child(4) span,
+li:nth-child(6) span {
+  background-color: rgb(20, 202, 80);
+  color: white;
+  padding: 3px 5px;
+  font-size: small;
+}
+
+.hero-section-1 {
+  padding-top: 30px;
+}
+
+.hero-tag h1 {
+  padding-top: 20px;
+  color: rgb(233, 107, 62);
+  font-size: xx-large;
+  font-weight: bold;
+  text-align: center;
+}
+
+.hero-tag p {
+  color: rgb(150, 146, 146);
+  text-align: center;
+  padding-top: 20px;
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.line-horizontal {
+  padding-top: 40px;
+}
+
+.hero-section-2 {
+  padding: 20px;
+}
+
+.hero-section-2 div h1 {
+  color: rgb(29, 28, 28);
+  font-size: x-large;
+}
+
+.list-of-reasons,
+.para-for-reason {
+  padding-top: 20px;
+}
+
+.list-of-reasons li {
+  font-weight: bolder;
+  padding-top: 20px;
+}
+
+.list-of-reasons p {
+  padding-left: 20px;
+  padding-top: 20px;
+}
+
+.research-section {
+  padding: 20px;
+}
+
+.research-section h4 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.research-section p {
+  padding-top: 20px;
+  color: rgb(150, 146, 146);
+}
+
+.research-lists {
+  padding-top: 20px;
+  color: rgb(150, 146, 146);
+}
+
+.research-lists span {
+  font-size: larger;
+}
+
+details {
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin: 10px 0;
+  padding: 0;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+summary {
+  font-weight: bold;
+  padding: 15px;
+  cursor: pointer;
+  list-style: none;
+  color: black;
+  transition: ease-in;
+}
+
+summary:hover {
+  color: #f7931e;
+  transition: 0.5s;
+}
+
+summary::before {
+  content: "➕ ";
+  color: #007f5f;
+}
+
+details[open] summary::before {
+  content: "➖ ";
+  color: #f7931e;
+}
+
+details > div {
+  padding: 15px;
+  color: #444;
+  background-color: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+/* .proof {
+  padding-bottom: 10px;
+} */
